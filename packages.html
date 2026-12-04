@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobeTrek Adventures | Packages</title>
+  <link rel="stylesheet" href="./assets/CSS/packages.css">
+</head>
+<body class="packages-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">GlobeTrek Adventures</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="Resort.html">Resorts</a>
+        <a href="transport.html">Transport</a>
+        <a href="guides.html">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Tour Packages</h1>
+        <p>Search and choose Sri Lanka tour packages by destination. This page uses simple JavaScript for filtering and price calculation.</p>
+      </div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ruwanwelisaya_Stupa_Anuradhapura.jpg/960px-Ruwanwelisaya_Stupa_Anuradhapura.jpg" alt="Sri Lanka tour package">
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Find the Best Package for Your Trip</h2>
+      <div class="filter-box">
+        <form id="packageSearchForm" class="form-row">
+          <div>
+            <label for="packageText">Type destination</label>
+            <input type="text" id="packageText" placeholder="Example: Kandy">
+          </div>
+          <div>
+            <label for="packagePlace">Choose from list</label>
+            <select id="packagePlace">
+              <option value="all">All Places</option>
+              <option value="Anuradhapura">Anuradhapura</option>
+              <option value="Colombo">Colombo</option>
+              <option value="Kandy">Kandy</option>
+              <option value="Nuwara Eliya">Nuwara Eliya</option>
+              <option value="Badulla">Badulla</option>
+              <option value="Galle">Galle</option>
+            </select>
+          </div>
+          <button type="submit">Search Packages</button>
+        </form>
+        <div class="small-list">
+          <span>Anuradhapura</span><span>Colombo</span><span>Kandy</span><span>Nuwara Eliya</span><span>Badulla</span><span>Galle</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card package-card" data-place="Anuradhapura"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ruwanwelisaya_Stupa_Anuradhapura.jpg/960px-Ruwanwelisaya_Stupa_Anuradhapura.jpg" alt="Anuradhapura"><h3>Anuradhapura Heritage Tour</h3><p>3 days ancient city trip.</p><p class="price">Rs. 68,000</p></article>
+        <article class="card package-card" data-place="Colombo"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Skyline_of_colombo_beira_lake.jpg" alt="Colombo"><h3>Colombo City Tour</h3><p>2 days city experience.</p><p class="price">Rs. 42,000</p></article>
+        <article class="card package-card" data-place="Kandy"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Kandy_Lake_-_Temple_of_the_Tooth.jpg" alt="Kandy"><h3>Kandy Culture Tour</h3><p>Temple, lake, and cultural show.</p><p class="price">Rs. 54,000</p></article>
+        <article class="card package-card" data-place="Nuwara Eliya"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Sri_Lanka%2C_Tea_plantations%2C_Nuwara_Eliya.jpg" alt="Nuwara Eliya"><h3>Nuwara Eliya Tea Tour</h3><p>Tea estates and cool climate.</p><p class="price">Rs. 66,000</p></article>
+        <article class="card package-card" data-place="Badulla"><img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Dunhinda_Falls.jpg" alt="Badulla"><h3>Badulla Nature Tour</h3><p>Waterfalls and mountain views.</p><p class="price">Rs. 63,000</p></article>
+        <article class="card package-card" data-place="Galle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Galle_Fort_Lighthouse.jpg" alt="Galle"><h3>Galle Coastal Tour</h3><p>Fort, lighthouse, and beaches.</p><p class="price">Rs. 60,000</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Package Booking Option</h2>
+      <form id="bookingForm" class="form-box">
+        <label for="customerName">Customer Name</label>
+        <input required type="text" id="customerName" placeholder="Enter customer name">
+        <label for="packagePhone">Phone Number</label>
+        <input required type="tel" id="packagePhone" placeholder="Enter phone number">
+        <label for="packageEmail">Gmail</label>
+        <input required type="email" id="packageEmail" placeholder="Enter Gmail">
+        <label for="packageAddress">Address</label>
+        <textarea required id="packageAddress" placeholder="Enter address"></textarea>
+        <label for="packageDate">Travel Date</label>
+        <input required type="date" id="packageDate">
+        <label for="bookingPackage">Package</label>
+        <select id="bookingPackage">
+          <option value="68000">Anuradhapura Heritage Tour - Rs. 68,000</option>
+          <option value="42000">Colombo City Tour - Rs. 42,000</option>
+          <option value="54000">Kandy Culture Tour - Rs. 54,000</option>
+          <option value="66000">Nuwara Eliya Tea Tour - Rs. 66,000</option>
+          <option value="63000">Badulla Nature Tour - Rs. 63,000</option>
+          <option value="60000">Galle Coastal Tour - Rs. 60,000</option>
+        </select>
+        <label for="travelers">Number of travelers</label>
+        <input type="number" id="travelers" min="1" value="1">
+        <p>Total: <strong id="packageTotal">Rs. 68,000</strong></p>
+        <button type="submit">Submit Booking</button>
+      </form>
+      <div id="packageMessage"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GlobeTrek Adventures - Sri Lanka Travel Website</p>
+    <p>Email: support@example.invalid | Phone: 202-555-0140</p>
+  </footer>
+
+  <script src="./assets/JS/packages.js"></script>
+</body>
+</html>
+
+
+
+
+

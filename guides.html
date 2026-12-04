@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobeTrek Adventures | Guides</title>
+  <link rel="stylesheet" href="./assets/CSS/guides.css">
+</head>
+<body class="guides-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">GlobeTrek Adventures</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="Resort.html">Resorts</a>
+        <a href="transport.html">Transport</a>
+        <a href="guides.html">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Travel Guides</h1>
+        <p>Find quick guide information for the six Sri Lanka destinations.</p>
+      </div>
+      <img src="./assets/files/Travel Manager.jpeg" alt="Travel guide">
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Find the Right Travel Guide Fast</h2>
+      <div class="filter-box">
+        <form id="guideSearchForm" class="form-row">
+          <div>
+            <label for="guideText">Type place</label>
+            <input type="text" id="guideText" placeholder="Example: Badulla">
+          </div>
+          <div>
+            <label for="guidePlace">Choose from list</label>
+            <select id="guidePlace">
+              <option value="all">All Places</option>
+              <option value="Anuradhapura">Anuradhapura</option>
+              <option value="Colombo">Colombo</option>
+              <option value="Kandy">Kandy</option>
+              <option value="Nuwara Eliya">Nuwara Eliya</option>
+              <option value="Badulla">Badulla</option>
+              <option value="Galle">Galle</option>
+            </select>
+          </div>
+          <button type="submit">Search Guide</button>
+        </form>
+        <div class="small-list">
+          <span>Anuradhapura</span><span>Colombo</span><span>Kandy</span><span>Nuwara Eliya</span><span>Badulla</span><span>Galle</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card guide-card" data-place="Anuradhapura"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ruwanwelisaya_Stupa_Anuradhapura.jpg/960px-Ruwanwelisaya_Stupa_Anuradhapura.jpg" alt="Anuradhapura stupa"><h3>Anuradhapura Guide</h3><p>Visit Ruwanwelisaya, Sri Maha Bodhi, ancient ruins, and museums.</p><p class="price">Rs. 12,000</p></article>
+        <article class="card guide-card" data-place="Colombo"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Skyline_of_colombo_beira_lake.jpg" alt="Colombo city"><h3>Colombo Guide</h3><p>Visit Galle Face, Pettah Market, Gangaramaya Temple, and city shops.</p><p class="price">Rs. 10,000</p></article>
+        <article class="card guide-card" data-place="Kandy"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Kandy_Lake_-_Temple_of_the_Tooth.jpg" alt="Temple of the Tooth in Kandy"><h3>Kandy Guide</h3><p>Visit Temple of the Tooth, Kandy Lake, and cultural shows.</p><p class="price">Rs. 11,000</p></article>
+        <article class="card guide-card" data-place="Nuwara Eliya"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Sri_Lanka%2C_Tea_plantations%2C_Nuwara_Eliya.jpg" alt="Nuwara Eliya tea estate"><h3>Nuwara Eliya Guide</h3><p>Visit tea estates, Gregory Lake, Victoria Park, and waterfalls.</p><p class="price">Rs. 13,000</p></article>
+        <article class="card guide-card" data-place="Badulla"><img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Dunhinda_Falls.jpg" alt="Dunhinda Falls in Badulla"><h3>Badulla Guide</h3><p>Visit Dunhinda Falls, mountain viewpoints, and quiet nature places.</p><p class="price">Rs. 12,500</p></article>
+        <article class="card guide-card" data-place="Galle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Galle_Fort_Lighthouse.jpg" alt="Galle Fort lighthouse"><h3>Galle Guide</h3><p>Visit Galle Fort, lighthouse, beaches, cafes, and old streets.</p><p class="price">Rs. 11,500</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Guide Booking Option</h2>
+      <form id="guideBookingForm" class="form-box">
+        <label for="guideCustomer">Customer Name</label>
+        <input required type="text" id="guideCustomer" placeholder="Enter customer name">
+        <label for="guidePhone">Phone Number</label>
+        <input required type="tel" id="guidePhone" placeholder="Enter phone number">
+        <label for="guideEmail">Gmail</label>
+        <input required type="email" id="guideEmail" placeholder="Enter Gmail">
+        <label for="guideAddress">Address</label>
+        <textarea required id="guideAddress" placeholder="Enter address"></textarea>
+        <label for="bookingGuidePlace">Guide Place</label>
+        <select id="bookingGuidePlace">
+          <option>Anuradhapura</option>
+          <option>Colombo</option>
+          <option>Kandy</option>
+          <option>Nuwara Eliya</option>
+          <option>Badulla</option>
+          <option>Galle</option>
+        </select>
+        <label for="guideDate">Guide Date</label>
+        <input required type="date" id="guideDate">
+        <p>Total: <strong id="guideTotal">Rs. 12,000</strong></p>
+        <button type="submit">Book Travel Guide</button>
+      </form>
+      <div id="guideBookingMessage"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GlobeTrek Adventures - Sri Lanka Travel Website</p>
+    <p>Email: support@example.invalid | Phone: 202-555-0140</p>
+  </footer>
+
+  <script src="./assets/JS/guides.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobeTrek Adventures | Transport</title>
+  <link rel="stylesheet" href="./assets/CSS/transport.css">
+</head>
+<body class="transport-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">GlobeTrek Adventures</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="Resort.html">Resorts</a>
+        <a href="transport.html">Transport</a>
+        <a href="guides.html">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Transport Service</h1>
+        <p>Check vehicle options and estimate transport price for the selected place.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80" alt="Tour transport vehicle">
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Check Transport Availability</h2>
+      <div class="filter-box">
+        <form id="transportSearchForm" class="form-row">
+          <div>
+            <label for="transportPlace">Travel place</label>
+            <select id="transportPlace">
+              <option value="all">All Places</option>
+              <option value="Anuradhapura">Anuradhapura</option>
+              <option value="Colombo">Colombo</option>
+              <option value="Kandy">Kandy</option>
+              <option value="Nuwara Eliya">Nuwara Eliya</option>
+              <option value="Badulla">Badulla</option>
+              <option value="Galle">Galle</option>
+            </select>
+          </div>
+          <div>
+            <label for="passengers">Passengers</label>
+            <input type="number" id="passengers" min="1" value="2">
+          </div>
+          <button type="submit">Check Transport</button>
+        </form>
+      </div>
+
+      <div class="grid">
+        <article class="card transport-card" data-place="Anuradhapura" data-price="42000"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=80" alt="Anuradhapura"><h3>Anuradhapura Family Van</h3><p>Van for ancient city trip.</p><p class="price">Rs. 42,000 per day</p></article>
+        <article class="card transport-card" data-place="Colombo" data-price="24000"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="Colombo"><h3>Colombo City Car</h3><p>Car for city travel.</p><p class="price">Rs. 24,000 per day</p></article>
+        <article class="card transport-card" data-place="Kandy" data-price="30000"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Kandy"><h3>Kandy Private Car</h3><p>Car for cultural trip.</p><p class="price">Rs. 30,000 per day</p></article>
+        <article class="card transport-card" data-place="Nuwara Eliya" data-price="45000"><img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=900&q=80" alt="Nuwara Eliya"><h3>Hill Country Van</h3><p>Van for mountain routes.</p><p class="price">Rs. 45,000 per day</p></article>
+        <article class="card transport-card" data-place="Badulla" data-price="39000"><img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=80" alt="Badulla"><h3>Badulla Mountain Van</h3><p>Van for waterfall trip.</p><p class="price">Rs. 39,000 per day</p></article>
+        <article class="card transport-card" data-place="Galle" data-price="27000"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=80" alt="Galle"><h3>Galle Coastal Car</h3><p>Car for coastal trip.</p><p class="price">Rs. 27,000 per day</p></article>
+      </div>
+      <div id="transportMessage"></div>
+    </section>
+
+
+    <section class="section">
+      <h2 class="section-title">Transport Booking Option</h2>
+      <form id="transportBookingForm" class="form-box">
+        <label for="transportCustomer">Customer Name</label>
+        <input required type="text" id="transportCustomer" placeholder="Enter customer name">
+        <label for="transportPhone">Phone Number</label>
+        <input required type="tel" id="transportPhone" placeholder="Enter phone number">
+        <label for="transportEmail">Gmail</label>
+        <input required type="email" id="transportEmail" placeholder="Enter Gmail">
+        <label for="transportAddress">Address</label>
+        <textarea required id="transportAddress" placeholder="Enter address"></textarea>
+        <label for="bookingTransportPlace">Travel Place</label>
+        <select id="bookingTransportPlace">
+          <option value="42000">Anuradhapura - Van</option>
+          <option value="24000">Colombo - Car</option>
+          <option value="30000">Kandy - Car</option>
+          <option value="45000">Nuwara Eliya - Van</option>
+          <option value="39000">Badulla - Van</option>
+          <option value="27000">Galle - Car</option>
+        </select>
+        <label for="transportDays">Number of Days</label>
+        <input type="number" id="transportDays" min="1" value="1">
+        <p>Total: <strong id="transportBookingTotal">Rs. 42,000</strong></p>
+        <button type="submit">Book Transport</button>
+      </form>
+      <div id="transportBookingMessage"></div>
+    </section>
+    <section class="section">
+      <h2 class="section-title">Transport Price Table</h2>
+      <table>
+        <tr><th>Place</th><th>Vehicle</th><th>Price</th></tr>
+        <tr><td>Anuradhapura</td><td>Van</td><td>Rs. 42,000</td></tr>
+        <tr><td>Colombo</td><td>Car</td><td>Rs. 24,000</td></tr>
+        <tr><td>Kandy</td><td>Car</td><td>Rs. 30,000</td></tr>
+        <tr><td>Nuwara Eliya</td><td>Van</td><td>Rs. 45,000</td></tr>
+        <tr><td>Badulla</td><td>Van</td><td>Rs. 39,000</td></tr>
+        <tr><td>Galle</td><td>Car</td><td>Rs. 27,000</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GlobeTrek Adventures - Sri Lanka Travel Website</p>
+    <p>Email: support@example.invalid | Phone: 202-555-0140</p>
+  </footer>
+
+  <script src="./assets/JS/transport.js"></script>
+</body>
+</html>
+
+
+
+
+
+

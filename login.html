@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobeTrek Adventures | Login</title>
+  <link rel="stylesheet" href="./assets/CSS/style.css">
+</head>
+<body class="login-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">GlobeTrek Adventures</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="Resort.html">Resorts</a>
+        <a href="transport.html">Transport</a>
+        <a href="guides.html">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Login and Register</h1>
+        <p>Users can login or create a new account.</p>
+      </div>
+      <img src="./assets/files/login background.jpg" alt="Login travel">
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">User Account</h2>
+      <div class="two-grid auth-grid">
+        <form id="loginForm" class="form-box" autocomplete="off">
+          <h3>Login</h3>
+          <label for="username">Email</label>
+          <input required type="email" id="username" name="login_email" placeholder="Enter email" autocomplete="off">
+          <label for="password">Password</label>
+          <input required type="password" id="password" name="login_password" placeholder="Enter password" autocomplete="new-password">
+          <button type="submit">Login</button>
+          <div id="loginMessage"></div>
+        </form>
+
+        <form id="registerForm" class="form-box" autocomplete="off">
+          <h3>Register</h3>
+          <label for="fullName">Full Name</label>
+          <input required type="text" id="fullName" name="register_full_name" placeholder="Enter full name" autocomplete="off">
+          <label for="registerEmail">Email</label>
+          <input required type="email" id="registerEmail" name="register_email" placeholder="Enter email" autocomplete="off">
+          <label for="registerPhone">Phone Number</label>
+          <input required type="tel" id="registerPhone" name="register_phone" placeholder="Enter phone number" autocomplete="off">
+          <label for="registerPassword">Password</label>
+          <input required type="password" id="registerPassword" name="register_password" placeholder="Create password" autocomplete="new-password">
+          <label for="confirmPassword">Confirm Password</label>
+          <input required type="password" id="confirmPassword" name="register_confirm_password" placeholder="Confirm password" autocomplete="new-password">
+          <button type="submit">Register</button>
+          <div id="registerMessage"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GlobeTrek Adventures - Sri Lanka Travel Website</p>
+    <p>Email: support@example.invalid | Phone: 202-555-0140</p>
+  </footer>
+
+  <script src="./assets/JS/login.js"></script>
+</body>
+</html>
+
+
+

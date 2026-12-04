@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobeTrek Adventures | Resorts</title>
+  <link rel="stylesheet" href="./assets/CSS/Resort.css">
+</head>
+<body class="resort-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">GlobeTrek Adventures</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="Resort.html">Resorts</a>
+        <a href="transport.html">Transport</a>
+        <a href="guides.html">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Resorts and Stays</h1>
+        <p>Choose a place and find a resort for your trip. JavaScript filters cards and calculates the stay cost.</p>
+      </div>
+      <img src="./assets/files/resort.jpg" alt="Resort">
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Plan Your Perfect Resort Stay</h2>
+      <div class="filter-box">
+        <form id="resortSearchForm" class="form-row">
+          <div>
+            <label for="resortText">Type location</label>
+            <input type="text" id="resortText" placeholder="Example: Galle">
+          </div>
+          <div>
+            <label for="resortPlace">Choose from list</label>
+            <select id="resortPlace">
+              <option value="all">All Places</option>
+              <option value="Anuradhapura">Anuradhapura</option>
+              <option value="Colombo">Colombo</option>
+              <option value="Kandy">Kandy</option>
+              <option value="Nuwara Eliya">Nuwara Eliya</option>
+              <option value="Badulla">Badulla</option>
+              <option value="Galle">Galle</option>
+            </select>
+          </div>
+          <button type="submit">Search Resorts</button>
+        </form>
+        <div class="small-list">
+          <span>Anuradhapura</span><span>Colombo</span><span>Kandy</span><span>Nuwara Eliya</span><span>Badulla</span><span>Galle</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card resort-card" data-place="Anuradhapura"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Anuradhapura"><h3>Anuradhapura Heritage Stay</h3><p>Simple heritage stay near the ancient city.</p><p class="price">Rs. 48,000 per night</p></article>
+        <article class="card resort-card" data-place="Colombo"><img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=900&q=80" alt="Colombo"><h3>Colombo City Hotel</h3><p>Modern city hotel.</p><p class="price">Rs. 63,000 per night</p></article>
+        <article class="card resort-card" data-place="Kandy"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80" alt="Kandy"><h3>Kandy Lake Resort</h3><p>Stay near Kandy Lake.</p><p class="price">Rs. 57,000 per night</p></article>
+        <article class="card resort-card" data-place="Nuwara Eliya"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80" alt="Nuwara Eliya"><h3>Nuwara Eliya Tea Resort</h3><p>Cool hill country stay.</p><p class="price">Rs. 69,000 per night</p></article>
+        <article class="card resort-card" data-place="Badulla"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=80" alt="Badulla"><h3>Badulla Mountain Stay</h3><p>Mountain and nature stay.</p><p class="price">Rs. 54,000 per night</p></article>
+        <article class="card resort-card" data-place="Galle"><img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80" alt="Galle"><h3>Galle Beach Resort</h3><p>Coastal resort stay.</p><p class="price">Rs. 72,000 per night</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Resort Booking Option</h2>
+      <form id="resortBookingForm" class="form-box">
+        <label for="resortCustomer">Customer Name</label>
+        <input required type="text" id="resortCustomer" placeholder="Enter customer name">
+        <label for="resortPhone">Phone Number</label>
+        <input required type="tel" id="resortPhone" placeholder="Enter phone number">
+        <label for="resortEmail">Gmail</label>
+        <input required type="email" id="resortEmail" placeholder="Enter Gmail">
+        <label for="resortAddress">Address</label>
+        <textarea required id="resortAddress" placeholder="Enter address"></textarea>
+        <label for="checkInDate">Check-in Date</label>
+        <input required type="date" id="checkInDate">
+        <label for="resortPrice">Resort</label>
+        <select id="resortPrice">
+          <option value="48000">Anuradhapura Heritage Stay - Rs. 48,000</option>
+          <option value="63000">Colombo City Hotel - Rs. 63,000</option>
+          <option value="57000">Kandy Lake Resort - Rs. 57,000</option>
+          <option value="69000">Nuwara Eliya Tea Resort - Rs. 69,000</option>
+          <option value="54000">Badulla Mountain Stay - Rs. 54,000</option>
+          <option value="72000">Galle Beach Resort - Rs. 72,000</option>
+        </select>
+        <label for="nights">Number of nights</label>
+        <input type="number" id="nights" min="1" value="1">
+        <p>Total: <strong id="resortTotal">Rs. 48,000</strong></p>
+        <button type="submit">Reserve Stay</button>
+      </form>
+      <div id="resortMessage"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GlobeTrek Adventures - Sri Lanka Travel Website</p>
+    <p>Email: support@example.invalid | Phone: 202-555-0140</p>
+  </footer>
+
+  <script src="./assets/JS/Resort.js"></script>
+</body>
+</html>
+
+
+
+
+
